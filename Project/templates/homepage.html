@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THILKA Restaurant</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='Css/style.css') }}">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo-section">
+
+        <img src="{{ url_for('static',
+        filename='Image/thilka_logo.png') }}"
+        alt="Logo">
+
+        <h2>THILKA</h2>
+
+    </div>
+
+
+    <nav>
+    <a href="/">Home</a>
+    <a href="/about">About</a>
+    <a href="/menu">Menu</a>
+    <a href="/reservation">Reservation</a>
+
+
+    </nav>
+
+</header>
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <h4>WELCOME TO</h4>
+
+        <h1>THILKA</h1>
+
+        <h2>RESTAURANT</h2>
+
+        <p>
+            Good Food. Good Mood.
+            Great Memories.
+        </p>
+
+        <button>Explore Menu</button>
+
+    </div>
+
+    <div class="hero-image">
+
+        <img src="{{ url_for('static',
+        filename='Image/restaurant_exterior.jpg') }}"
+        alt="Restaurant">
+
+    </div>
+
+</section>
+
+<section class="special-food">
+
+    <div class="food-image">
+
+        <img src="{{ url_for('static',
+        filename='Image/food.jpg') }}"
+        alt="Food">
+
+    </div>
+
+    <div class="food-text">
+
+        <h2>Chef's Special</h2>
+
+        <p>
+            Fresh ingredients, authentic flavors
+            and unforgettable dining experience.
+        </p>
+
+    </div>
+
+</section>
+
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>THILKA Menu</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='Css/style.css') }}">
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo-section">
+
+        <img src="{{ url_for('static',
+        filename='Image/thilka_logo.png') }}"
+        alt="Logo">
+
+        <h2>THILKA</h2>
+
+    </div>
+
+
+    <nav>
+    <a href="/">Home</a>
+    </nav>
+
+</header>
+
+<h1 class="title">OUR MENU</h1>
+
+<div class="menu-grid">
+
+<a href="/food/biryani" class="menu-card">
+<img src="{{ url_for('static', filename='Image/briyani.jpg') }}">
+<h3>Chicken Biryani</h3>
+<p>₹250</p>
+</a>
+
+<a href="/food/pizza" class="menu-card">
+<img src="{{ url_for('static', filename='Image/pizza.jpg') }}">
+<h3>Pizza</h3>
+<p>₹299</p>
+</a>
+
+<a href="/food/burger" class="menu-card">
+<img src="{{ url_for('static', filename='Image/burger.jpg') }}">
+<h3>Burger</h3>
+<p>₹199</p>
+</a>
+
+<a href="/food/friedrice" class="menu-card">
+<img src="{{ url_for('static', filename='Image/friedrice.jpg') }}">
+<h3>Fried Rice</h3>
+<p>₹220</p>
+</a>
+
+<a href="/food/noodles" class="menu-card">
+<img src="{{ url_for('static', filename='Image/noodles.jpg') }}">
+<h3>Noodles</h3>
+<p>₹180</p>
+</a>
+
+<a href="/food/chicken65" class="menu-card">
+<img src="{{ url_for('static', filename='Image/chicken65.jpg') }}">
+<h3>Chicken 65</h3>
+<p>₹200</p>
+</a>
+
+<a href="/food/salad" class="menu-card">
+<img src="{{ url_for('static', filename='Image/salad.jpg') }}">
+<h3>Salad</h3>
+<p>₹150</p>
+</a>
+
+<a href="/food/juice" class="menu-card">
+<img src="{{ url_for('static', filename='Image/juice.jpg') }}">
+<h3>Fresh Juice</h3>
+<p>₹120</p>
+</a>
+
+<a href="/food/cake" class="menu-card">
+<img src="{{ url_for('static', filename='Image/cake.jpg') }}">
+<h3>Chocolate Cake</h3>
+<p>₹160</p>
+</a>
+
+<a href="/food/icecream" class="menu-card">
+<img src="{{ url_for('static', filename='Image/icecream.jpg') }}">
+<h3>Ice Cream</h3>
+<p>₹100</p>
+</a>
+
+</div>
+
+</body>
+</html>

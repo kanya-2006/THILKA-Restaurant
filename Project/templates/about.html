@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - THILKA Restaurant</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='Css/style.css') }}">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo-section">
+
+        <img src="{{ url_for('static',
+        filename='Image/thilka_logo.png') }}"
+        alt="Logo">
+
+        <h2>THILKA</h2>
+
+    </div>
+
+
+    <nav>
+    <a href="/">Home</a>
+    </nav>
+
+</header>
+<section class="about-banner">
+
+    <h1>ABOUT US</h1>
+
+    <p>
+        Welcome to THILKA Restaurant
+    </p>
+
+    <h3>
+        "Serving happiness through food since 2025"
+    </h3>
+
+</section>
+
+<section class="story-section">
+
+    <div class="story-image">
+
+        <img src="{{ url_for('static',
+        filename='Image/restaurant_exterior.jpg') }}">
+
+    </div>
+
+    <div class="story-text">
+
+        <h2>OUR STORY</h2>
+
+        <p>
+            THILKA Restaurant was founded with a vision
+            to bring people together through delicious
+            food and warm hospitality.
+        </p>
+
+    </div>
+
+</section>
+
+<section class="mission-vision">
+
+    <div class="box">
+
+        <h2>OUR MISSION</h2>
+
+        <p>
+            To provide fresh, high-quality food and
+            excellent customer service.
+        </p>
+
+    </div>
+
+    <div class="box">
+
+        <h2>OUR VISION</h2>
+
+        <p>
+            To become the most loved restaurant known
+            for taste, quality and memorable experiences.
+        </p>
+
+    </div>
+
+</section>
+
+<section class="why-us">
+
+    <h2>WHY CHOOSE US?</h2>
+
+    <div class="features">
+
+        <div class="feature">✓ Fresh Ingredients</div>
+
+        <div class="feature">✓ Experienced Chefs</div>
+
+        <div class="feature">✓ Hygienic Kitchen</div>
+
+        <div class="feature">✓ Premium Dining Experience</div>
+
+        <div class="feature">✓ Friendly Service</div>
+
+    </div>
+
+</section>
+
+<section class="chef-section">
+
+    <img src="{{ url_for('static',
+    filename='Image/chef.jpg') }}">
+
+    <h2>MEET OUR CHEF</h2>
+
+    <h3>Chef Mr.Dhamu</h3>
+
+    <p>10+ Years Experience</p>
+
+</section>
+
+<section class="review-section">
+
+    <h2>CUSTOMER SATISFACTION</h2>
+
+    <h1>⭐⭐⭐⭐⭐</h1>
+
+    <h3>4.9 / 5 Rating</h3>
+
+    <p>1000+ Happy Customers</p>
+
+</section>
+
+<footer>
+
+    <h2>THILKA Restaurant</h2>
+
+    <p>📞 +91 98765 43210</p>
+
+    <p>📧 thilkarestaurant@gmail.com</p>
+
+    <p>📍 Chennai, Tamil Nadu</p>
+
+</footer>
+
+</body>
+</html>

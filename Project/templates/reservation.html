@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Reservation - THILKA Restaurant</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static',
+          filename='Css/style.css') }}">
+</head>
+
+<body>
+<header>
+
+    <div class="logo-section">
+
+        <img src="{{ url_for('static',
+        filename='Image/thilka_logo.png') }}"
+        alt="Logo">
+
+        <h2>THILKA</h2>
+
+    </div>
+
+
+    <nav>
+    <a href="/">Home</a>
+    </nav>
+
+</header>
+
+<section class="reservation-section">
+
+    <div class="reservation-box">
+
+        <h1>Book A Table</h1>
+
+        <p>
+            Reserve your table and enjoy a
+            premium dining experience.
+        </p>
+
+            <form method="POST">
+
+    <input type="text" name="full_name" required placeholder="Name">
+
+    <input type="email" name="email" required placeholder="E-Mail">
+
+    <input type="tel" name="phone" required placeholder="Phone-No">
+
+    <input type="date" name="booking_date" required placeholder="Date">
+
+    <input type="time" name="booking_time" required placeholder="Time">
+
+    <input type="number" name="guests" required placeholder="No.Of.Guests">
+
+    <textarea name="special_request" placeholder="Special Request"></textarea>
+
+    <button type="submit">
+        Reserve Now
+    </button>
+
+</form>
+
+    </div>
+
+</section>
+
+</body>
+</html>
